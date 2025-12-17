@@ -1,0 +1,6 @@
+78,79c78,79
+<    					//$txt1.=$row['IEAN'].'	';
+< 					$txt1.=$linea_de_texto[$f][2].' ';
+---
+>    					//$txt1.=$row['IEAN'].'';
+> 					$txt1.=$linea_de_texto[$f][2].'	';
